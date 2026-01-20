@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пекарня Вкус & Традиция - Свежая выпечка с любовью</title>
+    <meta name="description" content="Свежая выпечка ручной работы из натуральных ингридиентов.Хлеб, пироги, десерты по семейным рецептам. Доставка и самовывоз.">
+    <meta name="keywords" content="пекарня, свежая выпечка, хлеб, пироги, десерты, домашняя выпечка, натуральные продукты">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD микроразметка -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Пекарня 'Вкус & Традиция'",
+        "image": "https://vkus-i-tradiciya.ru/images/logo.jpg",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Пирогова, 15",
+            "addressLocality": "Москва",
+            "postalCode": "101000"
+        },
+        "openingHours": "Mo-Fr 08:00-20:00, Sa-Su 09:00-18:00",
+        "telephone": "+74951234567",
+        "priceRange": "₽₽"
+    }
+</script>
+</head>
+<body>
+    <!-- header -->
+     <header class="header"
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <div class="logo-text">Вкус & Традиция</div>
+            </a>
+
+            <nav class="nav">
+                <button class="nav__burger" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                    <li class="nav__item"><a href="#products" class="nav__link">Ассортимент</a></li>
+                    <li class="nav__item"><a href="#process" class="nav__link">Как мы работаем</a></li>
+                    <li class="nav__item"><a href="#testimonials" class="nav__link">Отзывы</a></li>
+                    <li class="nav__item"><a href="#order" class="nav__link">Заказать</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Свежая выпечка с любовью каждое утро</h1>
+                <p class="hero__subtitle">Натуральные ингредиенты, семейные рецепты и душевная атмосфера в каждой крошке</p>
+                <button class="btn btn--primary scroll-to-order">Выбрать выпечку</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">О нас</h2>
+            <div class="about__content">
+                <p class="about__text">Мы — семейная пекарня "Вкус & Традиция", которая вот уже более 10 лет радует москвичей свежей выпечкой. Наши рецепты передаются из поколения в поколение, а каждое изделие мы создаём с особой заботой и вниманием.</p>
+
+                <div class="principles">
+                    <div class="principle">
+                        <div class="principle__icon">🍞</div>
+                        <h3 class="principle__title">Свежее каждый день</h3>
+                        <p class="principle__desc">Выпекаем небольшими партиями несколько раз в день</p>
+                    </div>
+                    
+                    <div class="principle">
+                        <div class="principle__icon">🌾</div>
+                        <h3 class="principle__title">Натурально</h3>
+                        <p class="principle__desc">Только натуральные ингредиенты от проверенных поставщиков</p>
+                    </div>
+                    
+                    <div class="principle">
+                        <div class="principle__icon">❤️</div>
+                        <h3 class="principle__title">С любовью</h3>
+                        <p class="principle__desc">В каждое изделие вкладываем душу и семейные традиции</p>
+                    </div>
+                    
+                    <div class="principle">
+                        <div class="principle__icon">👨‍🍳</div>
+                        <h3 class="principle__title">Ручная работа</h3>
+                        <p class="principle__desc">Все изделия готовятся вручную нашими пекарями</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Gallery -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Наша свежая выпечка</h2>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Всё</button>
+                <button class="filter-btn" data-filter="bread">Хлеб</button>
+                <button class="filter-btn" data-filter="pies">Пироги</button>
+                <button class="filter-btn" data-filter="desserts">Десерты</button>
+                <button class="filter-btn" data-filter="seasonal">Сезонное</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Товары будут загружены через JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">Как мы работаем</h2>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <h3 class="step__title">Вы оставляете заявку</h3>
+                    <p class="step__desc">На сайте или по телефону</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <h3 class="step__title">Мы звоним для уточнения</h3>
+                    <p class="step__desc">Уточняем детали заказа в течение 15 минут</p>
+                </div>
+
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <h3 class="step__title">Готовим к назначенному времени</h3>
+                    <p class="step__desc">Свежая выпечка будет ждать вас точно в срок</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step__number">4</div>
+                    <h3 class="step__title">Вы забираете или получаете доставку</h3>
+                    <p class="step__desc">Наслаждаетесь вкуснейшей выпечкой</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonials -->
+     <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Отзывы наших клиентов</h2>
+            
+            <div class="testimonials-carousel">
+                <div class="carousel-container" id="carouselContainer">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial__content">
+                            <img src="images/Мария.jpg" alt="Фото клиента Мария" class="testimonial__photo">
+                            <h3 class="testimonial__name">Мария</h3>
+                            <p class="testimonial__text">"Очень вкусный хлеб! Покупаем каждую неделю. Дети в восторге от ваших круассанов. Спасибо за качество!"</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="testimonial__content">
+                            <img src="images/Иван.jpg" alt="Фото клиента Иван" class="testimonial__photo">
+                            <h3 class="testimonial__name">Иван</h3>
+                            <p calss="testimonial__text">"Заказывал торт на юбелей. Все были в восторге! Очень вкусно и красиво. Обязательно буду рекомендовать."</p>
+                        </div>
+                    </div>  
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial__content">
+                            <img src="images/Ольга.jpg" alt="Фото клиента Ольга" class="testimonial__photo">
+                            <h3 class="testimonial__name">Ольга</h3>
+                            <p class="testimonial__text">"Люблю вашу сезонную выпечку! Особенно пироги с ягодами. Всегда свежие и ароматные. Спасибо!"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn prev" aria-label="Предыдущий отзыв">‹</button>
+                <button class="carousel-btn next" aria-label="Следующий отзыв">›</button>
+
+                         <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+         <!-- Order Form -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2 class="section-title">Закажите свежую выпечку прямо сейчас!</h2>
+            
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label for="name">Имя *</label>
+                    <input type="text" id="name" name="name" required>
+                    <div class="error-message" id="nameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <div class="error-message" id="phoneError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                
+    <div class="form-group">
+                    <label for="product">Выберите изделие</label>
+                    <select id="product" name="product">
+                        <option value="">-- Выберите --</option>
+                        <option value="Хлеб ржаной">Хлеб ржаной - 250 ₽</option>
+                        <option value="Пирог с яблоками">Пирог с яблоками - 450 ₽</option>
+                        <option value="Круассан">Круассан - 150 ₽</option>
+                        <option value="consultation">Нужна консультация</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="comment">Комментарий к заказу</label>
+                    <textarea id="comment" name="comment" rows="4"></textarea>
+                </div>
+                
+                <div class="form-group form-checkbox">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">Согласен с <a href="/privacy-policy.html" target="_blank">политикой обработки персональных данных</a> *</label>
+                    <div class="error-message" id="agreeError"></div>
+                </div>
+                
+                <button type="submit" class="btn btn--primary btn--block">Отправить заказ</button>
+            </form>
+            
+            <div id="successMessage" class="success-message" style="display: none;">
+                <h3>Спасибо! Мы свяжемся с вами в течение 15 минут.</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__about">
+                    <a href="#" class="logo">
+                        <div class="logo-text">Вкус & Традиция</div>
+                    </a>
+                    <p class="footer__slogan">Свежая выпечка с любовью каждое утро</p>
+                </div>
+                
+                <div class="footer__contacts">
+                    <h3 class="footer__title">Контакты</h3>
+                    <address class="footer__address">
+                        <p>г. Москва, ул. Пирогова, 15</p>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="mailto:hello@vkus-i-tradiciya.ru">hello@vkus-i-tradiciya.ru</a></p>
+                    </address>
+                    
+                    <div class="footer__schedule">
+                        <p><strong>График работы:</strong></p>
+                        <p>Пн-Пт: 8:00 – 20:00</p>
+                        <p>Сб-Вс: 9:00 – 18:00</p>
+                    </div>
+                </div>
+                
+                <div class="footer__social">
+                    <h3 class="footer__title">Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link instagram">IG</a>
+                        <a href="https://wa.me/74951234567" target="_blank" aria-label="WhatsApp" class="social-link whatsapp">WA</a>
+                        <a href="https://vk.com" target="_blank" aria-label="ВКонтакте" class="social-link vk">VK</a>
+                    </div>
+                </div>
+                
+                <div class="footer__map">
+                    <div class="map-placeholder">
+                        <p>г. Москва, ул. Пирогова, 15</p>
+                        <p>Показать на карте →</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="copyright">&copy; 2024 Пекарня "Вкус & Традиция". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+                        
+</body>
+</html>
